@@ -1,0 +1,141 @@
+/* components/Footer.css */
+.footer {
+  background-color: var(--dark-color);
+  color: white;
+  padding: 60px 0 30px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.footer-logo {
+  flex: 0 0 30%;
+  max-width: 30%;
+}
+
+.footer-description {
+  margin-top: 15px;
+  line-height: 1.6;
+  opacity: 0.8;
+  max-width: 300px;
+}
+
+.footer-links {
+  flex: 0 0 70%;
+  max-width: 70%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  flex: 0 0 30%;
+  max-width: 30%;
+}
+
+.footer-column h4 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  position: relative;
+}
+
+.footer-column h4::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+  bottom: -8px;
+  left: 0;
+  border-radius: 3px;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+  opacity: 0.8;
+  transition: var(--transition);
+  cursor: none;
+}
+
+.footer-column ul li:hover {
+  opacity: 1;
+  transform: translateX(5px);
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+  cursor: none;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-link {
+  color: white;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: var(--transition);
+  cursor: none;
+}
+
+.social-link:hover {
+  opacity: 1;
+  color: var(--primary-color);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.footer-bottom p {
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 992px) {
+  .footer-logo,
+  .footer-links {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  
+  .footer-logo {
+    margin-bottom: 40px;
+  }
+  
+  .footer-column {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-column {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
